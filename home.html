@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VoxSnap</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="left">
+    <span class="back" onclick="location.href='index.html'">←</span>
+    <span class="logo">VoxSnap</span>
+  </div>
+
+  <div class="right">
+    <span onclick="location.href='create.html'">Create Poll</span>
+  </div>
+
+  <div class="right">
+    <div id="avatar"></div>
+    <span onclick="location.href='profile.html'">Profile</span>
+  </div>
+</header>
+
+<div id="feed"></div>
+
+<script src="home.js"></script>
+</body>
+</html>
+<style>
+  body{
+ background:linear-gradient(135deg,#1e2f2f,#2f5d62,#5eaaa8);
+ min-height:100vh;
+ font-family:'Segoe UI',sans-serif;
+}
+
+.bar{
+ background:rgba(0,0,0,.25);
+ backdrop-filter:blur(10px);
+ padding:15px 30px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ color:white;
+}
+
+.logo{font-size:22px;letter-spacing:2px;}
+
+.bar span{
+ cursor:pointer;
+ padding:6px 14px;
+ border-radius:20px;
+ transition:.3s;
+}
+
+.bar span:hover{
+ background:#7fffd4;
+ color:#000;
+ box-shadow:0 0 12px #7fffd4;
+}
+
+#avatar{
+ width:40px;
+ height:40px;
+ border-radius:50%;
+ background:#7fffd4;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:20px;
+ box-shadow:0 0 12px #7fffd4;
+}
+
+#feed{
+ padding:30px 20%;
+ display:flex;
+ flex-direction:column;
+ gap:22px;
+}
+
+.post{
+ background:rgba(255,255,255,.1);
+ border:1px solid rgba(255,255,255,.2);
+ padding:18px;
+ border-radius:18px;
+ color:white;
+ box-shadow:0 10px 20px rgba(0,0,0,.4);
+ animation:fade .4s;
+}
+
+.post img{
+ width:100%;
+ border-radius:14px;
+ margin:12px 0;
+}
+
+.post button{
+ background:#7fffd4;
+ border:none;
+ border-radius:20px;
+ padding:6px 16px;
+ cursor:pointer;
+ margin-right:6px;
+}
+
+.post button:hover{
+ box-shadow:0 0 10px #7fffd4;
+}
+
+.tools{
+ float:right;
+ font-size:12px;
+ cursor:pointer;
+ margin-left:10px;
+ color:#7fffd4;
+}
+
+@keyframes fade{
+ from{opacity:0;transform:translateY(10px);}
+ to{opacity:1;transform:translateY(0);}
+}
+</style>

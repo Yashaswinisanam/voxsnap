@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile – VoxSnap</title>
+<link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<header class="bar">
+  <span onclick="location.href='home.html'">← Back</span>
+
+</header>
+<h3>Your Profile</h3>
+<section class="profile-card">
+  <div id="avatarBox"></div>
+  <h2 id="username"></h2>
+
+  <div class="stats">
+    <div><span id="postCount">0</span><p>Posts</p></div>
+    <div><span id="reactCount">0</span><p>Reactions</p></div>
+  </div>
+</section>
+
+<section id="myPosts"></section>
+
+<script src="profile.js"></script>
+</body>
+</html>
+<style>
+  body{
+ background:linear-gradient(135deg,#3a1c71,#d76d77,#ffaf7b);
+ min-height:100vh;
+ font-family:'Segoe UI',sans-serif;
+ color:white;
+}
+
+.bar{
+ background:rgba(0,0,0,.3);
+ padding:14px 24px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ backdrop-filter:blur(10px);
+}
+
+.bar span{
+ cursor:pointer;
+ padding:6px 16px;
+ border-radius:20px;
+ transition:.3s;
+}
+
+
+.bar span:hover{
+ background:#fff;
+ color:#000;
+ box-shadow:0 0 12px white;
+}
+h3{
+ text-align:center;
+ margin-top:20px;
+ letter-spacing:2px;
+    font-weight:normal;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #b5cf4e;
+}
+
+.profile-card{
+ margin:40px auto;
+ width:300px;
+ background:rgba(0,0,0,.25);
+ border-radius:20px;
+ padding:20px;
+ text-align:center;
+ box-shadow:0 12px 25px rgba(0,0,0,.4);
+}
+
+#avatarBox{
+ width:80px;
+ height:80px;
+ margin:auto;
+ border-radius:50%;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:36px;
+ box-shadow:0 0 20px rgba(255,255,255,.8);
+}
+
+.stats{
+ display:flex;
+ justify-content:space-around;
+ margin-top:20px;
+}
+
+.stats div{
+ transition:.3s;
+}
+
+.stats div:hover{
+ transform:scale(1.1);
+ color:#ffaf7b;
+}
+
+#myPosts{
+ padding:0 20%;
+ display:flex;
+ flex-direction:column;
+ gap:15px;
+}
+
+.post{
+ background:rgba(255,255,255,.15);
+ padding:14px;
+ border-radius:14px;
+ box-shadow:0 6px 15px rgba(0,0,0,.3);
+}
+.post img{
+ width:100%;
+ border-radius:10px;
+ margin-top:10px;
+}
+</style>
